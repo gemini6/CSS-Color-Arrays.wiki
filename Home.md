@@ -17,7 +17,7 @@
     <dd>- .git</dd>
     <dd>
         <dl>
-            <dt>- css</dt>
+            <dt>- <strong>css/</strong></dt>
             <dd>- css-color-arrays.css</dd>
             <dd>- css-color-grid.css</dd>
             <dd>- globals.css</dd>
@@ -26,7 +26,7 @@
     </dd>
     <dd>
         <dl>
-            <dt>- css-color-value-arrays</dt>
+            <dt>- <strong>css-color-value-arrays/</strong></dt>
             <dd>- java.txt</dd>
             <dd>- javascript.txt</dd>
             <dd>- php.txt</dd>
@@ -35,21 +35,37 @@
     <dd>
     <dd>
         <dl>
-            <dt>- docs</dt>
+            <dt>- <strong>docs/</strong></dt>
             <dd>- LICENSE</dd>
             <dd>- README.md</dd>
+            <dd>- site-color-scheme.txt</dd>
         </dl>
     <dd>
     <dd>
         <dl>
-            <dt>- js</dt>
+            <dt>- <strong>js/</strong></dt>
             <dd>- css-color-grid.js</dd>
             <dd>- rerun-prism-highlight.js</dd>
             <dd>- sub-page-switch.js</dd>
         </dl>
     </dd>
-    <dd>- res</dd>
-    <dd>vendor</dt>
+    <dd>
+        <dl>
+            <dt>- <strong>res/</strong></dt>
+        </dl>
+    </dd>
+    <dd>
+        <dl>
+            <dt>- <strong>vendor/</strong></dt>
+            <dd>
+                <dl>
+                    <dt>- prism/</dt>
+                    <dd>- prism.css</dd>
+                    <dd>- prism.js</dd>
+                </dl>
+            </dd>
+        </dl>
+    </dt>
     <dd>- .gitignore</dt>
     <dd>- css-color-arrays.html</dd>
     <dd>- css-color-grid.html</dd>
